@@ -608,6 +608,10 @@ p{
     margin-top: 0;
     margin-bottom: 0px;
 }
+.testimonial-text + .testimonial-text::before {
+  content: "\A";
+  white-space: pre;
+}
 
 /* SIDE PROJECTS ////////////////////////////////////////////////////////////// */
 .contenedor-side{
